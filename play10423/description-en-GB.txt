@@ -1,0 +1,37 @@
+Pay less to charge your electric car, without thinking about it: every evening, Chargenda tells you when to plug in, how far to charge, and what it will cost.
+
+About 20% cheaper than plugging in as soon as you get home, with more than 8 hours of charging out of 10 during off-peak hours (day/night contract, tested on 5,000 simulated charging weeks).
+
+Nothing to buy or install: the app works with your current car, charger and contract.
+
+HOW IT WORKS
+1. Enter your car, your tariff and your trips (or "I drive a lot" if you'd rather not enter anything).
+2. Chargenda works out the cheapest time, at night or during the day.
+3. In the evening, a reminder tells you to plug in. In the morning, you leave with enough range.
+
+WHAT YOU GET
+• Next charge: the time, the target level and the cost; "Decline this charge" suggests another time
+• 14 days ahead: the expected battery level day by day
+• Every tariff: off-peak hours, dynamic tariff (market price), solar surplus, EDF Tempo, your supplier's price grid
+• Weather: consumption takes into account the forecast temperature for each trip
+• Trips calculated from your addresses or imported from your calendar
+• Household: several cars, one charger; the lowest battery goes first
+• 12-month summary and comparison with petrol or diesel
+• Simple for everyone: one big "It's plugged in" button, large buttons, a high-contrast mode
+
+COMPANY CAR
+• Monthly statement to sign for your employer's reimbursement (CREG rate in Belgium)
+• A space at work tomorrow? Answer yes or no and the plan adapts
+• Lease mileage tracking
+
+BUSINESSES AND FLEETS
+• A separate business space: chargers, car schedule, battery readings
+• A QR code so drivers can report the battery level
+• Up to 20 vehicles
+
+YOUR DATA
+No ads, account optional. Your data stays on your phone: only what a calculation needs (an address, a rounded position for the weather, a price zone) goes to the app's service. Sync between phone and computer is encrypted: the service cannot read it. One anonymous weekly count, which you can turn off.
+
+Advanced option: battery level read automatically for BMW cars (CarData).
+
+In English, French, Dutch, German, Spanish and Italian. Calculations are estimates: always check your range before you set off.

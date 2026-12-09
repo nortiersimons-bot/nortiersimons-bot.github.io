@@ -1,0 +1,7 @@
+fr-FR: Chaque soir, quand brancher votre voiture électrique pour payer moins.
+nl-NL: Elke avond: wanneer u uw elektrische auto inplugt om minder te betalen.
+en-GB: Every evening: when to plug in your electric car so you pay less.
+en-US: Every evening: when to plug in your electric car so you pay less.
+de-DE: Jeden Abend: wann Sie Ihr E-Auto anstecken, um weniger zu zahlen.
+es-ES: Cada noche: cuándo enchufar su coche eléctrico para pagar menos.
+it-IT: Ogni sera: quando collegare la Sua auto elettrica per pagare meno.

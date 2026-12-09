@@ -1,0 +1,37 @@
+Payez moins pour recharger votre voiture électrique, sans y penser : chaque soir, Chargenda vous dit quand la brancher, jusqu'à combien, et ce que ça va coûter.
+
+Environ 20 % moins cher que de brancher dès le retour à la maison, avec plus de 8 heures de recharge sur 10 en heures creuses (contrat jour/nuit, testé sur 5 000 semaines de recharge simulées).
+
+Rien à acheter ni à installer : l'appli marche avec votre voiture, votre borne et votre contrat actuels.
+
+COMMENT ÇA MARCHE
+1. Indiquez votre voiture, votre tarif et vos trajets (ou « Je roule beaucoup » si vous ne voulez rien saisir).
+2. Chargenda calcule le moment le moins cher, la nuit comme en journée.
+3. Le soir, un rappel vous dit de brancher. Le matin, vous partez avec assez d'autonomie.
+
+CE QUE VOUS AVEZ
+• Prochaine recharge : l'heure, le niveau visé et le coût ; « Refuser cette recharge » propose un autre moment
+• 14 jours d'avance : le niveau de batterie prévu jour après jour
+• Tous les tarifs : heures creuses, tarif dynamique (prix du marché), surplus solaire, Tempo d'EDF, grille de votre fournisseur
+• Météo : la consommation tient compte de la température prévue pour chaque trajet
+• Trajets calculés depuis vos adresses ou importés de votre agenda
+• Foyer : plusieurs voitures, une borne ; la batterie la plus basse passe en premier
+• Bilan sur 12 mois et comparaison avec l'essence ou le diesel
+• Simple pour tous : un grand bouton « C'est branché », de grands boutons, un mode grand contraste
+
+VOITURE DE SOCIÉTÉ
+• Relevé du mois à signer pour le remboursement par votre employeur (tarif CREG en Belgique)
+• « Place au travail demain ? » : un oui ou un non, et le plan s'adapte
+• Suivi des kilomètres du leasing
+
+ENTREPRISES ET FLOTTES
+• Un espace entreprise séparé : bornes, planning des voitures, relevé des batteries
+• Un QR code pour que les chauffeurs notent la batterie
+• Jusqu'à 20 véhicules
+
+VOS DONNÉES
+Sans publicité, compte facultatif. Vos données restent sur votre téléphone : seul le nécessaire au calcul (une adresse, une position arrondie pour la météo, une zone de prix) part au service de l'appli. La synchronisation entre téléphone et ordinateur est chiffrée : le service ne peut pas la lire. Un comptage anonyme par semaine, que vous pouvez arrêter.
+
+Option avancée : niveau de batterie lu automatiquement pour les BMW (CarData).
+
+En français, néerlandais, anglais, allemand, espagnol et italien. Les calculs sont des estimations : vérifiez toujours l'autonomie avant de partir.

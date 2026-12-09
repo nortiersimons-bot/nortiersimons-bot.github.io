@@ -1,0 +1,37 @@
+Pague menos por cargar su coche eléctrico, sin pensar en ello: cada noche, Chargenda le dice cuándo enchufarlo, hasta cuánto y lo que va a costar.
+
+Alrededor de un 20 % más barato que enchufar nada más llegar a casa, con más de 8 de cada 10 horas de carga en horas valle (contrato día/noche, probado en 5.000 semanas de carga simuladas).
+
+Nada que comprar ni instalar: la app funciona con su coche, su cargador y su contrato actuales.
+
+CÓMO FUNCIONA
+1. Indique su coche, su tarifa y sus trayectos (o «Conduzco mucho» si no quiere introducir nada).
+2. Chargenda calcula el momento más barato, de noche o de día.
+3. Por la noche, un aviso le recuerda enchufar. Por la mañana, sale con autonomía suficiente.
+
+LO QUE OBTIENE
+• Próxima carga: la hora, el nivel objetivo y el coste; «Rechazar esta recarga» propone otro momento
+• 14 días por delante: el nivel de batería previsto día a día
+• Todas las tarifas: horas valle, tarifa dinámica (precio de mercado), excedente solar, Tempo de EDF, la tabla de precios de su comercializadora
+• Tiempo: el consumo tiene en cuenta la temperatura prevista de cada trayecto
+• Trayectos calculados desde sus direcciones o importados de su calendario
+• Hogar: varios coches, un cargador; la batería más baja va primero
+• Balance de 12 meses y comparación con gasolina o diésel
+• Sencilla para todos: un gran botón «Está enchufado», botones grandes, un modo de alto contraste
+
+COCHE DE EMPRESA
+• Resumen mensual para firmar y que su empresa le reembolse (tarifa CREG en Bélgica)
+• ¿Plaza en el trabajo mañana? Sí o no, y el plan se adapta
+• Seguimiento de los km del leasing
+
+EMPRESAS Y FLOTAS
+• Un espacio de empresa aparte: puntos de carga, planificación de los coches, nivel de las baterías
+• Un código QR para que los conductores indiquen la batería
+• Hasta 20 vehículos
+
+SUS DATOS
+Sin publicidad, cuenta opcional. Sus datos se quedan en su teléfono: solo lo necesario para un cálculo (una dirección, una posición redondeada para el tiempo, una zona de precios) va al servicio de la app. La sincronización entre teléfono y ordenador está cifrada: el servicio no puede leerla. Un recuento anónimo por semana, que puede desactivar.
+
+Opción avanzada: nivel de batería leído automáticamente en los BMW (CarData).
+
+En español, francés, neerlandés, inglés, alemán e italiano. Los cálculos son estimaciones: compruebe siempre la autonomía antes de salir.

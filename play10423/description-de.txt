@@ -1,0 +1,37 @@
+Zahlen Sie weniger fürs Laden Ihres E-Autos, ohne daran zu denken: Jeden Abend sagt Ihnen Chargenda, wann Sie anstecken, bis wie viel Sie laden und was es kostet.
+
+Rund 20 % günstiger als sofort nach der Heimkehr anzustecken, mit mehr als 8 von 10 Ladestunden im Niedertarif (Tag/Nacht-Tarif, getestet mit 5.000 simulierten Ladewochen).
+
+Nichts zu kaufen oder zu installieren: Die App funktioniert mit Ihrem jetzigen Auto, Ihrer Wallbox und Ihrem Vertrag.
+
+SO FUNKTIONIERT ES
+1. Geben Sie Ihr Auto, Ihren Tarif und Ihre Fahrten ein (oder „Ich fahre viel“, wenn Sie nichts eingeben möchten).
+2. Chargenda berechnet die günstigste Zeit, nachts wie tagsüber.
+3. Am Abend erinnert Sie eine Nachricht ans Anstecken. Am Morgen fahren Sie mit genug Reichweite los.
+
+WAS SIE BEKOMMEN
+• Nächster Ladevorgang: Uhrzeit, Zielstand und Kosten; „Diesen Ladevorgang ablehnen“ schlägt eine andere Zeit vor
+• 14 Tage im Voraus: der erwartete Akkustand Tag für Tag
+• Alle Tarife: Niedertarif, dynamischer Tarif (Marktpreis), Solarüberschuss, EDF Tempo, das Preisblatt Ihres Anbieters
+• Wetter: Der Verbrauch berücksichtigt die vorhergesagte Temperatur jeder Fahrt
+• Fahrten aus Ihren Adressen berechnet oder aus Ihrem Kalender importiert
+• Haushalt: mehrere Autos, eine Wallbox; der niedrigste Akku hat Vorrang
+• Bilanz über 12 Monate und Vergleich mit Benzin oder Diesel
+• Einfach für alle: ein großer Knopf „Ist angeschlossen“, große Schaltflächen, ein Modus mit hohem Kontrast
+
+FIRMENWAGEN
+• Monatliche Aufstellung zum Unterschreiben für die Erstattung durch den Arbeitgeber (CREG-Tarif in Belgien)
+• Morgen ein Platz bei der Arbeit? Ja oder Nein, und der Plan passt sich an
+• Kilometerstand des Leasings im Blick
+
+UNTERNEHMEN UND FLOTTEN
+• Ein eigener Firmenbereich: Ladepunkte, Planung der Autos, Akkustände
+• Ein QR-Code, mit dem Fahrer den Akkustand melden
+• Bis zu 20 Fahrzeuge
+
+IHRE DATEN
+Keine Werbung, Konto freiwillig. Ihre Daten bleiben auf Ihrem Handy: Nur was eine Berechnung braucht (eine Adresse, eine gerundete Position fürs Wetter, eine Preiszone) geht an den Dienst der App. Die Synchronisation zwischen Handy und Computer ist verschlüsselt: Der Dienst kann sie nicht lesen. Eine anonyme Zählung pro Woche, die Sie abschalten können.
+
+Erweiterte Option: Akkustand bei BMW automatisch ausgelesen (CarData).
+
+Auf Deutsch, Französisch, Niederländisch, Englisch, Spanisch und Italienisch. Die Berechnungen sind Schätzungen: Prüfen Sie vor der Abfahrt immer die Reichweite.

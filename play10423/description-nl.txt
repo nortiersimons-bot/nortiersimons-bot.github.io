@@ -1,0 +1,37 @@
+Betaal minder om uw elektrische auto te laden, zonder erbij na te denken: elke avond zegt Chargenda wanneer u inplugt, tot hoeveel, en wat het gaat kosten.
+
+Ongeveer 20 % goedkoper dan meteen inpluggen bij thuiskomst, met meer dan 8 van de 10 laaduren in de daluren (dag/nachtcontract, getest op 5 000 gesimuleerde laadweken).
+
+Niets te kopen of te installeren: de app werkt met uw huidige auto, laadpaal en contract.
+
+ZO WERKT HET
+1. Geef uw auto, uw tarief en uw ritten in (of "Ik rijd veel" als u niets wilt invullen).
+2. Chargenda berekent het goedkoopste moment, 's nachts of overdag.
+3. 's Avonds herinnert een melding u eraan om in te pluggen. 's Ochtends vertrekt u met genoeg bereik.
+
+WAT U KRIJGT
+• Volgende laadbeurt: het uur, het beoogde niveau en de kosten; "Deze laadbeurt weigeren" stelt een ander moment voor
+• 14 dagen vooruit: het verwachte batterijniveau dag na dag
+• Alle tarieven: daluren, dynamisch tarief (marktprijs), zonne-overschot, EDF Tempo, de tariefkaart van uw leverancier
+• Weer: het verbruik houdt rekening met de verwachte temperatuur voor elke rit
+• Ritten berekend vanaf uw adressen of geïmporteerd uit uw agenda
+• Gezin: meerdere auto's, één laadpaal; de laagste batterij gaat voor
+• Overzicht over 12 maanden en vergelijking met benzine of diesel
+• Eenvoudig voor iedereen: één grote knop "Is aangesloten", grote knoppen, een modus met hoog contrast
+
+BEDRIJFSWAGEN
+• Maandoverzicht om te ondertekenen voor de terugbetaling door uw werkgever (CREG-tarief in België)
+• "Plek op het werk morgen?": ja of nee, en het plan past zich aan
+• Opvolging van de leasekilometers
+
+BEDRIJVEN EN WAGENPARKEN
+• Een aparte bedrijfsruimte: laadpalen, planning van de auto's, overzicht van de batterijen
+• Een QR-code waarmee chauffeurs de batterij doorgeven
+• Tot 20 voertuigen
+
+UW GEGEVENS
+Geen reclame, account optioneel. Uw gegevens blijven op uw telefoon: alleen wat nodig is voor een berekening (een adres, een afgeronde positie voor het weer, een prijszone) gaat naar de dienst van de app. De synchronisatie tussen telefoon en computer is versleuteld: de dienst kan ze niet lezen. Eén anonieme telling per week, die u kunt uitschakelen.
+
+Geavanceerde optie: batterijniveau automatisch uitgelezen voor BMW's (CarData).
+
+In het Nederlands, Frans, Engels, Duits, Spaans en Italiaans. De berekeningen zijn schattingen: controleer altijd het bereik voordat u vertrekt.
